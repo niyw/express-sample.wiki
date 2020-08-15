@@ -1,3 +1,3 @@
-items1
-items2
-items3
+* items1
+* items2
+* items3
